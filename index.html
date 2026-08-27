@@ -8,15 +8,18 @@
     content="bubbles.js — a zero-dependency WebGL soap-bubble screensaver. Thin-film light interference, implemented after Iwasaki, Matsuzawa & Nishita (CGI 2004)." />
   <title>Bubbles — WebGL Soap-Bubble Screensaver</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%2398d1ef' stroke-width='8'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Vleid/vista.css/dist/vista.css" />
+  <link rel="stylesheet" href="https://vladiftime.github.io/vista.css/vista.css" />
   <style>
+    :root {
+      --vista-font: clamp(9pt, 1.2vw, 13.5pt) "Segoe UI", "SegoeUI", "Noto Sans", sans-serif;
+    }
+
     body {
       margin: 0;
       padding: 0;
       min-height: 100vh;
-      /* Same wallpaper as the vista.css demo / vladifti.me portfolio */
-      background: #3a6e9c url("https://cdn.jsdelivr.net/gh/Vleid/vista.css/dist/vista-bg-2.jpg") no-repeat center top / cover fixed;
-      font-family: "Segoe UI", "SegoeUI", "Noto Sans", sans-serif;
+      /* Same wallpaper as vladifti.me */
+      background: #3a6e9c url("https://vladiftime.github.io/vista.css/vista-bg-2.jpg") no-repeat center top / cover fixed;
     }
 
     #bubbles-overlay {
@@ -42,15 +45,19 @@
     }
 
     .stage .window {
-      width: min(460px, 100%);
+      width: min(540px, 100%);
     }
 
-    .window-body {
-      padding: 14px 16px;
+    .title-bar-text {
+      display: flex;
+      align-items: center;
+      gap: 5px;
     }
 
-    .window-body p {
-      margin: 0 0 12px 0;
+    .title-bar-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
     }
 
     .buttons {
@@ -85,20 +92,27 @@
 
 <body>
   <div class="stage">
-    <div class="window glass active">
+    <div class="window active project-card" style="max-width: 100%;">
       <div class="title-bar">
-        <div class="title-bar-text">Bubbles — WebGL Soap-Bubble Screensaver</div>
+        <div class="title-bar-text">
+          <img class="title-bar-icon" src="img/icons/design.png" alt="" loading="lazy"> Bubbles — WebGL Soap-Bubble
+          Screensaver
+        </div>
         <div class="title-bar-controls">
-          <button aria-label="Minimize"></button>
-          <button aria-label="Maximize"></button>
           <button aria-label="Close"></button>
         </div>
       </div>
-      <div class="window-body">
-        <p>
-          Physically based soap bubbles rendered with thin-film light
-          interference, after Iwasaki, Matsuzawa &amp; Nishita (CGI 2004).
+      <div class="window-body has-space">
+        <p class="instruction">
+          WebGL 1.0 &bull; thin-film light interference &bull; zero dependencies
         </p>
+        <p>
+          Physically based soap bubbles rendered with the method of Iwasaki,
+          Matsuzawa &amp; Nishita (CGI 2004). The shimmering colors come from
+          real spectral interference, precomputed into a reflectivity lookup
+          texture.
+        </p>
+        <h3 style="margin-top: 24px">Controls</h3>
         <div class="buttons">
           <button class="default" id="btn-show">Show</button>
           <button id="btn-hide">Hide</button>
@@ -110,8 +124,8 @@
   </div>
 
   <p class="footnote">
-    Demo window styled with <a href="https://github.com/Vleid/vista.css" target="_blank" rel="noopener">vista.css</a>
-    · source on <a href="https://github.com/VladIftime/bubbles" target="_blank" rel="noopener">GitHub</a>
+    Demo styled with <a href="https://github.com/VladIftime/vista.css" target="_blank" rel="noopener">vista.css</a>
+    &middot; source on <a href="https://github.com/VladIftime/bubbles" target="_blank" rel="noopener">GitHub</a>
   </p>
 
   <canvas id="bubbles-overlay"></canvas>

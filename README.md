@@ -1,11 +1,8 @@
 # bubbles.js
 
-A zero-dependency WebGL **soap-bubble screensaver** for your website. Physically based thin-film light interference — the bubbles shimmer with real spectral colors, not a texture loop.
-
-- **Single file** — no dependencies, no build step, ~14 KB
-- **WebGL 1.0** — works everywhere, including older devices
-- **Zero GPU cost when hidden** — the render loop only runs while bubbles are visible
-- **Accessibility** — honors `prefers-reduced-motion` and pauses when the tab is hidden
+A zero-dependency WebGL **soap-bubble screensaver** for your website. Physically based thin-film light interference.
+- **Single file** — ~14 KB
+- **WebGL 1.0** 
 - **Idle-aware** — optional screensaver mode: bubbles appear after a configurable idle delay and vanish on any activity
 
 > **Demo:** https://VladIftime.github.io/bubbles/
@@ -103,7 +100,7 @@ Physics (drift, buoyancy, bounce, bubble–bubble collisions, spawn/fade lifecyc
 
 - **Kei Iwasaki, Keichi Matsuzawa, Tomoyuki Nishita** — *"Real-Time Rendering of Soap Bubbles Taking into Account Light Interference."* Computer Graphics International 2004 (CGI 2004), pp. 344–348, University of Tokyo. [dblp record](https://dblp.org/rec/conf/cgi/IwasakiMN04)
 - **Windows Vista Bubbles screensaver** (© Microsoft) — visual inspiration; this project is an independent WebGL implementation of the CGI 2004 paper.
-- **vista.css** — [github.com/Vleid/vista.css](https://github.com/Vleid/vista.css) (MIT) — the demo page's window, buttons, and wallpaper are styled with vista.css, loaded from jsDelivr. The background image is the Windows Vista default wallpaper, used for demo purposes only.
+- **vista.css** — [github.com/VladIftime/vista.css](https://github.com/VladIftime/vista.css) (MIT) — the demo page's window, buttons, and wallpaper are styled with vista.css, loaded from its GitHub Pages site (`https://vladiftime.github.io/vista.css/`). The background image is the Windows Vista default wallpaper and the title-bar icon is a Windows Vista system icon (© Microsoft), both used for demo purposes only.
 - Originally developed for the [vladifti.me](https://vladifti.me) portfolio.
 
 ## GitHub Pages
@@ -112,4 +109,4 @@ The demo is published with GitHub Pages via a GitHub Actions workflow (`.github/
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The bubbles code is free to use in personal and commercial projects. The demo wallpaper is © Microsoft and included only by remote reference for demonstration.
+MIT — see [LICENSE](LICENSE). The bubbles code is free to use in personal and commercial projects. The demo wallpaper and title-bar icon are © Microsoft assets used only for demonstration.
