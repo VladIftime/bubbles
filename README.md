@@ -7,6 +7,8 @@ A zero-dependency WebGL **soap-bubble screensaver** for your website. Physically
 
 > **Demo:** https://VladIftime.github.io/bubbles/
 
+![Bubbles demo](demo.gif)
+
 ## Quick start
 
 1. Add a canvas to your page:
